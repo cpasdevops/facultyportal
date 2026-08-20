@@ -1,0 +1,6 @@
+{
+  "name": "Faculty Portal",
+  "description": "A college faculty portal for tracking student attendance, managing rosters, and submitting grades.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
